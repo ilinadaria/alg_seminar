@@ -32,5 +32,5 @@ Visualize using a force-directed layout
 </p>
 
 <p align="center">
-  <em>Cluster separation across algorithms.</em>
+  <em>Cluster separation across algorithms</em>
 </p>
